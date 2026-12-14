@@ -1,0 +1,3 @@
+# FilterManager4 DB server list  (format:  company id = host:port)
+# 'default' is used for any company that has no line of its own.
+default = raonwoori.iptime.org:3306
